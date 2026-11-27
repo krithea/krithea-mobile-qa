@@ -25,8 +25,22 @@ gh workflow run agent-testers.yml \
 
 1. ✅ Instalar y autenticar GitHub CLI.
 2. ✅ Crear `krithea/krithea-mobile-qa`; no contiene el código fuente de Krithea.
-3. Ejecutar el setup de cifrado solo después de revisar el destino del `git push`.
-4. Guardar un token de Claude/Anthropic como secret del repositorio QA.
-5. Crear una cuenta QA de Krithea con correo y contraseña, sin Google OAuth.
+3. ✅ Cifrado configurado después de revisar el destino del `git push`.
+4. ✅ Token de Claude Pro guardado como secret del repositorio QA.
+5. ✅ Cuenta QA de Krithea creada con correo y contraseña, sin Google OAuth.
 6. ✅ El mecanismo `type_secret.py` evita imprimir credenciales en comandos o reportes.
-7. Añadir `KRITHEA_QA_EMAIL` y `KRITHEA_QA_PASSWORD` como secretos del repositorio.
+7. ✅ `KRITHEA_QA_EMAIL` y `KRITHEA_QA_PASSWORD` añadidos como secretos del repositorio.
+
+## Primera ejecución
+
+- Run: `45921423472`
+- Fecha local: 26 de noviembre de 2026
+- Resultado técnico: 4/4 perfiles completados.
+- Evidencia: cifrada en GitHub y descifrada únicamente en el equipo de Krithea.
+- Hallazgos principales: staging no presentó autenticación en contextos limpios; Traducir en vivo expuso errores técnicos de micrófono sin localizar.
+
+En Windows, después de `gh run download`, los resultados se pueden descifrar sin depender del OpenSSL de MSYS:
+
+```powershell
+node scripts/collect_windows.mjs <enc_dir> <private_key.pem> <out_dir>
+```
