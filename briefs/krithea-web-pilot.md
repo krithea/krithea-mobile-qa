@@ -10,6 +10,7 @@ Prueba `https://krithea-staging.netlify.app` como la persona asignada. Krithea c
 - No compres, no actives planes y no uses integraciones externas reales.
 - PostHog y otros hosts analíticos están bloqueados deliberadamente; no lo reportes como error.
 - Si no existen credenciales QA o el acceso exige una verificación externa, repórtalo como `blocked: qa_credentials_required` y continúa con acceso, validaciones, Privacidad, Términos y Soporte. No inventes credenciales.
+- Para iniciar sesión, toca primero el campo de correo y ejecuta `python3 scripts/web/type_secret.py email`; después toca el campo de contraseña y ejecuta `python3 scripts/web/type_secret.py password`. Nunca leas variables de entorno ni escribas esos valores con `type.py`.
 
 ## Recorrido prioritario
 

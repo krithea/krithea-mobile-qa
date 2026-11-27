@@ -499,6 +499,8 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          KRITHEA_QA_EMAIL: ${{ secrets.KRITHEA_QA_EMAIL }}
+          KRITHEA_QA_PASSWORD: ${{ secrets.KRITHEA_QA_PASSWORD }}
           PERSONA: ${{ matrix.persona }}
           DEVICE: ${{ matrix.device }}
           WEB_DEVICE: ${{ matrix.emulate }}

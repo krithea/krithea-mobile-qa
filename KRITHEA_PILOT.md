@@ -23,9 +23,10 @@ gh workflow run agent-testers.yml \
 
 ## Pendientes antes de ejecutar
 
-1. Instalar y autenticar GitHub CLI.
-2. Crear un repositorio QA separado; no publicar el código fuente de Krithea.
+1. ✅ Instalar y autenticar GitHub CLI.
+2. ✅ Crear `krithea/krithea-mobile-qa`; no contiene el código fuente de Krithea.
 3. Ejecutar el setup de cifrado solo después de revisar el destino del `git push`.
 4. Guardar un token de Claude/Anthropic como secret del repositorio QA.
 5. Crear una cuenta QA de Krithea con correo y contraseña, sin Google OAuth.
-6. Añadir las credenciales QA como secretos y un mecanismo de tipeo que nunca las imprima en logs o reportes.
+6. ✅ El mecanismo `type_secret.py` evita imprimir credenciales en comandos o reportes.
+7. Añadir `KRITHEA_QA_EMAIL` y `KRITHEA_QA_PASSWORD` como secretos del repositorio.
