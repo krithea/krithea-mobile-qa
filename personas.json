@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "krithea_es_small",
+    "platform": "web",
+    "profile": "Profesional colombiano, 39, usa un iPhone pequeño con una mano y tiene poca paciencia con formularios largos.",
+    "goal": "Entrar a Krithea, entender la pantalla principal y encontrar cómo subir o grabar contenido sin perderse.",
+    "locale": "es-CO",
+    "geo": [4.711, -74.0721],
+    "device": {"name": "iPhone SE, Safari (WebKit), español Colombia", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "krithea_es_dark",
+    "platform": "web",
+    "profile": "Estudiante mexicano, 24, navega de noche en Android y espera respuestas rápidas y controles obvios.",
+    "goal": "Recorrer el acceso y localizar YouTube, audio, traducción en vivo y Mentor sin instrucciones externas.",
+    "locale": "es-MX",
+    "geo": [19.4326, -99.1332],
+    "device": {"name": "Pixel 7, Chrome (Chromium), modo oscuro", "emulate": "Pixel 7", "theme": "dark"}
+  },
+  {
+    "id": "krithea_es_motion",
+    "platform": "web",
+    "profile": "Abogada española, 52, lee todo con cuidado y usa reducción de movimiento.",
+    "goal": "Comprobar que acceso, privacidad, términos, navegación y acciones principales sean claros y estables.",
+    "locale": "es-ES",
+    "geo": [40.4168, -3.7038],
+    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit), movimiento reducido", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+  },
+  {
+    "id": "krithea_es_tablet",
+    "platform": "web",
+    "profile": "Docente chilena, 47, trabaja desde una tableta y alterna entre lectura, videos y notas.",
+    "goal": "Evaluar el aprovechamiento del espacio, la navegación y que ningún panel o botón quede fuera de pantalla.",
+    "locale": "es-CL",
+    "geo": [-33.4489, -70.6693],
+    "device": {"name": "iPad Mini, Safari (WebKit), español Chile", "emulate": "iPad Mini", "theme": "light", "increase_contrast": true}
   }
 ]
