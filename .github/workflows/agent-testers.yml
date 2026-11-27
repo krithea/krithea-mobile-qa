@@ -461,7 +461,9 @@ jobs:
   web:
     needs: plan
     if: needs.plan.outputs.web != '[]'
-    runs-on: ubuntu-latest
+    # Playwright 1.58 does not install browser dependencies on GitHub's
+    # ubuntu-26.04 image yet. Keep web QA deterministic until upstream adds it.
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
     strategy:
       fail-fast: false
